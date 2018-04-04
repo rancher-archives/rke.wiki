@@ -12,7 +12,7 @@ rke can use any machine to build a Kubernetes cluster. You can provide any machi
 
 ### Getting started
 
-To find out more about using rke, jump to our [Quick Start Guide]({{page.rkebaseurl}}/quick-start-guide/).
+To find out more about using rke, jump to our [Quick Start Guide](https://github.com/rancher/rke/wiki/Quick-Start-Guide).
 
 ### Latest Release
 
