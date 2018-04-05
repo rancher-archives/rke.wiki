@@ -17,12 +17,13 @@ rke version v0.1.5
 
 ### Preparing Linux machines to be used in the cluster
 
-The Kubernetes cluster components are launched using Docker on a Linux machine. You can use any Linux you want, as long as you can install Docker on it. The most commonly used OS is the current Ubuntu LTS release, 16.04. Kubernetes runs integration tests on the following Docker versions: `1.12.6`, `1.13.1` and `17.03.2`. We follow these tested Docker versions by marking them as supported. To make installing Docker easy, we've created `install-docker` scripts. Pick the version you want to install and run the command in the `Install Script` column to install it.
+The Kubernetes cluster components are launched using Docker on a Linux machine. You can use any Linux you want, as long as you can install Docker on it. The most commonly used OS is the current Ubuntu LTS release, 16.04. Kubernetes runs integration tests on the following Docker versions: `1.11.2` to `1.13.1`, and `17.03.x`. We follow these tested Docker versions by marking them as supported. To make installing Docker easy, we've created `install-docker` scripts. Pick the version you want to install and run the command in the `Install Script` column to install it.
 
 Version   | Supported? | Install Script |
 ----------|------------|------------------
-`1.12.6`  | Yes        | `curl https://releases.rancher.com/install-docker/1.12.6.sh | sh` |
-`1.13.1`  | Yes        | `curl https://releases.rancher.com/install-docker/1.13.1.sh | sh` |
+`1.11.2`  | Yes        | `curl https://releases.rancher.com/install-docker/1.11.sh | sh` |
+`1.12.6`  | Yes        | `curl https://releases.rancher.com/install-docker/1.12.sh | sh` |
+`1.13.1`  | Yes        | `curl https://releases.rancher.com/install-docker/1.13.sh | sh` |
 `17.03.2` | Yes        | `curl https://releases.rancher.com/install-docker/17.03.sh | sh` |
 
 You can test if Docker is installed correctly by running `docker version`, it should show the client and server version.
